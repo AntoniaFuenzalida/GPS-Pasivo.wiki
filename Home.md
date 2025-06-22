@@ -107,9 +107,11 @@ bcrypt 5.1.1
 Librería para el hasheo seguro de contraseñas y autenticación de usuarios.
 
 **Arquitectura de datos: **
+
 ![image](https://github.com/user-attachments/assets/4c789262-60d6-4331-b10e-1fa0fecf7576)
 
 **Arquitectura del proyecto: **
+
 ![image](https://github.com/user-attachments/assets/9e3173aa-7f77-42a1-a23b-8c4824ffe8cc)
 
 El sistema emplea una separación estándar entre la aplicación cliente y el servidor:
